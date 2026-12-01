@@ -1,5 +1,7 @@
 # Oxigênio Brasil
 
+[Reviewer evidence and scope](docs/licence-scope.md) · [CI workflow](.github/workflows/ci.yml)
+
 **Portuguese-first open research for auditable data, evaluation and adaptation of language models to Brazilian contexts.**
 
 Oxigênio Brasil is an open-source research initiative focused on Brazilian Portuguese, data governance, model evaluation and responsible adaptation. The project does **not** claim to have trained a Brazilian foundation model yet. Its current public standard is narrower: make assumptions, datasets, evaluation paths and limitations inspectable before larger model claims are made.
